@@ -2078,7 +2078,7 @@
      "size": "l"
     },
     {
-     "text": "Ton cœur *s'emballe*.",
+     "text": "Ton cœur *s'emballe*",
      "size": "l"
     },
     {
@@ -2323,5 +2323,31 @@
   "post_text": "Ce mot pour l'école a 5 fautes. Tu les vois ? 🔍\n\nÉcris ton score en commentaire : 1, 2, 3, 4 ou 5 👇\n\nUn mot à la maîtresse, un message aux autres parents… LexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends.\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #mamandys #parentsdys #dys #quiz #orthographe #lexylab",
   "tiktok_title": "5 fautes dans un mot pour l'école",
   "tiktok_text": "Ce mot pour l'école a 5 fautes 🔍 Ton score en commentaire 👇 #dyslexie #mamandys #dys #quiz #lexylab"
+ },
+ {
+  "id": "demo-notes-message-coloc",
+  "format": "demo",
+  "pilier": "demo",
+  "cible": "etudiants",
+  "hypothese": "Une demo produit sur un message du quotidien (colocation) retient aussi bien que les demos école/candidature (5,0-5,2 s sur IG), et élargit les sujets étudiants",
+  "params": {
+   "hook": "Un simple message\naux colocs… et *les fautes* ?",
+   "app": "notes",
+   "title": "Message aux colocs",
+   "screen": "Salut tout le monde ! Ce soir, il faut [acheté|acheter] du pain, des [tomate|tomates] et du [fromaje|fromage]. Qui vient avec moi ?",
+   "explain": "« acheter » : après « il faut », on écrit *« -er »*.",
+   "subs": [
+    "Tu écris ton message…",
+    "Les fautes sont *soulignées*",
+    "LexyLab t'explique la règle",
+    "Un clic, c'est corrigé",
+    "Ton message est prêt"
+   ],
+   "badge": "✓ Message prêt",
+   "music": "calme"
+  },
+  "post_text": "Même un petit message aux colocs, tu le relis trois fois avant de l'envoyer ? 😅\n\nLexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends. Il explique certaines règles, et marche sur Mac et Windows, sans internet.\n\nEt toi, c'est quel message du quotidien qui te fait le plus douter ? 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #etudiant #colocation #orthographe #lexylab",
+  "tiktok_title": "Un message aux colocs sans fautes",
+  "tiktok_text": "Même un message aux colocs, tu le relis 3 fois ? 😅 #dyslexie #dys #etudiant #lexylab"
  }
 ]

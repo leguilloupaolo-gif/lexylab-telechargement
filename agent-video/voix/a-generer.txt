@@ -375,3 +375,9 @@ voix/demo-word-lettre-motivation-s4.m4a|Ta lettre est prête.|principale
 voix/quiz-mot-carnet-q.m4a|Ce mot pour l'école a 5 fautes. Tu les vois ?|principale
 voix/quiz-mot-carnet-a.m4a|LexyLab les a toutes trouvées.|principale
 voix/quiz-mot-carnet-c.m4a|Tu en as trouvé combien ? Dis-le en commentaire.|principale
+voix/demo-notes-message-coloc-hook.m4a|Un simple message aux colocs… et les fautes ?|principale
+voix/demo-notes-message-coloc-s0.m4a|Tu écris ton message…|principale
+voix/demo-notes-message-coloc-s1.m4a|Les fautes sont soulignées.|principale
+voix/demo-notes-message-coloc-s2.m4a|LexyLab t'explique la règle.|principale
+voix/demo-notes-message-coloc-s3.m4a|Un clic, c'est corrigé.|principale
+voix/demo-notes-message-coloc-s4.m4a|Ton message est prêt.|principale
