@@ -670,5 +670,27 @@
       "tiktok": 445181631
     },
     "instagram_file_id": "2026-11-28-demo-gmail-stage"
+  },
+  {
+    "date": "2026-11-29",
+    "id": "kin-pov-lire-voix-haute",
+    "fichier": "reseaux-sociaux/auto/2026-11-29-kin-pov-lire-voix-haute.mp4",
+    "format": "kinetic",
+    "pilier": "emotion",
+    "cible": "tous les dys",
+    "hypothese": "Un 2e souvenir d'école (lire à voix haute devant la classe), avec l'appel à commenter écrit à l'écran, retient comme la dictée et obtient des commentaires",
+    "raison_stats": "Plan du mix (dim 29), voix 6/6. IG (relevé 29/11) : l'émotion école retient parmi les mieux (dictée rouge 5,2 s, 162 vues) avec le quiz (5,8 s) et la demo (5,0-5,2 s) ; « tous les dys » = meilleure cible moyenne. 0 commentaire malgré les questions en légende : test de l'appel à commenter écrit à l'écran. Format et thème (kinetic bleu) différents des 3 derniers posts (demo Gmail clair, sketch cartoon, carrousel sombre). 10 h = meilleure heure du dimanche IG (2582) et TikTok (816).",
+    "decor": "-",
+    "style": "theme bleu",
+    "rendu": "texte animé (kinetic)",
+    "heures": {
+      "instagram": "10:00",
+      "tiktok": "10:00"
+    },
+    "voix": "6/6",
+    "metricool": {
+      "tiktok": 446136435
+    },
+    "instagram_file_id": "2026-11-29-kin-pov-lire-voix-haute"
   }
 ]
