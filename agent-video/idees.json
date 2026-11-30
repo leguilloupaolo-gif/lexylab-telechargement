@@ -2349,5 +2349,63 @@
   "post_text": "Même un petit message aux colocs, tu le relis trois fois avant de l'envoyer ? 😅\n\nLexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends. Il explique certaines règles, et marche sur Mac et Windows, sans internet.\n\nEt toi, c'est quel message du quotidien qui te fait le plus douter ? 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #etudiant #colocation #orthographe #lexylab",
   "tiktok_title": "Un message aux colocs sans fautes",
   "tiktok_text": "Même un message aux colocs, tu le relis 3 fois ? 😅 #dyslexie #dys #etudiant #lexylab"
+ },
+ {
+  "id": "kin-pov-tableau",
+  "format": "kinetic",
+  "pilier": "emotion",
+  "cible": "tous les dys",
+  "hypothese": "Un 3e souvenir d'école (écrire au tableau) en kinetic sombre, avec l'appel « moi aussi » à l'écran, confirme que l'émotion école retient et fait commenter",
+  "params": {
+   "theme": "sombre",
+   "music": "tension",
+   "slides": [
+    {
+     "text": "POV : t'es dys et le prof dit « Viens écrire au tableau »",
+     "size": "l"
+    },
+    {
+     "text": "La craie dans la main, *toute la classe* dans ton dos.",
+     "size": "l"
+    },
+    {
+     "text": "Tu doutes de chaque lettre. Tu *effaces*. Tu recommences.",
+     "size": "l"
+    },
+    {
+     "text": "Et pourtant, tu connaissais *la réponse*.",
+     "size": "l"
+    },
+    {
+     "text": "Aujourd'hui, un correcteur pensé *pour la dyslexie* existe.",
+     "sub": "Il souligne les fautes en direct, sur l'ordi.",
+     "size": "m"
+    },
+    {
+     "text": "Toi aussi, tu as vécu ça ? Écris *moi aussi* en commentaire.",
+     "size": "m"
+    }
+   ]
+  },
+  "post_text": "POV : t'es dys et le prof te demande de venir écrire au tableau.\n\nLa craie dans la main, toute la classe dans ton dos. Tu doutes de chaque lettre, tu effaces, tu recommences. Alors que tu connaissais la réponse.\n\nAujourd'hui, LexyLab souligne les fautes en direct quand tu écris sur l'ordi, même quand tu écris les mots comme tu les entends.\n\nToi aussi, tu as vécu ça ? Écris « moi aussi » en commentaire 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dys #dysorthographie #ecole #souvenirsdecole #tableau #lexylab",
+  "tiktok_title": "POV : écrire au tableau devant la classe",
+  "tiktok_text": "POV : le prof te demande d'écrire au tableau 😶 Écris « moi aussi » si tu as vécu ça 👇 #dyslexie #dys #ecole #lexylab"
+ },
+ {
+  "id": "quiz-mail-absence",
+  "format": "quiz",
+  "pilier": "engagement",
+  "cible": "eleves et etudiants",
+  "hypothese": "Un quiz sur un mail d'absence au prof (sujet étudiant) garde le niveau des quiz du quotidien (5,8 s) et fait commenter le score",
+  "params": {
+   "question": "Ce mail au prof a *5 fautes*.\nTu les vois ? 🔍",
+   "sentence": "Bonjour Monsieur, je serai [apsent|absent] [demin|demain] [matain|matin]. Je vous [envoit|envoie] mon [travaille|travail] ce soir.",
+   "seconds": 6,
+   "cta": "Tu en as trouvé combien ?\nDis-le en commentaire 👇",
+   "answer": "LexyLab les a *toutes* trouvées."
+  },
+  "post_text": "Ce mail au prof a 5 fautes. Tu les vois ? 🔍\n\nÉcris ton score en commentaire : 1, 2, 3, 4 ou 5 👇\n\nLexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends. Dans Gmail, Outlook et Word.\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #etudiant #quiz #orthographe #lexylab",
+  "tiktok_title": "5 fautes dans un mail au prof",
+  "tiktok_text": "Ce mail au prof a 5 fautes 🔍 Ton score en commentaire 👇 #dyslexie #dys #etudiant #quiz #lexylab"
  }
 ]
