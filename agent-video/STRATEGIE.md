@@ -109,6 +109,14 @@ mais on ne fait jamais passer un dessin ou une maquette pour l'appli réelle.
 - TikTok : rien publié depuis le 10/11 (limite Metricool), donc pas de comparaison (avant : 691 vues de moyenne, 4 fois Instagram).
 - Décision proposée : ajuster. Garder le rendu soigné (sans bâton), mais plus de quiz, demos produit et émotion école, et des carrousels « à garder » avec partenaires. Débloquer TikTok en priorité.
 
+**Analyse du 30/11/2026** (Reels Instagram du 9/11 au 30/11 ; TikTok toujours sans données) :
+- Instagram, 7 derniers jours : quiz, demo et émotion école (4 posts) font ~158 vues et 5,2 s de temps moyen ; les présentations texte hors émotion (job, mémoire, mot au prof, messages : 4 posts) font ~109 vues et 3,5 s. L'écart se confirme sur 2 semaines : **quiz > demo > émotion école > texte seul**.
+- Meilleurs temps sur 3 semaines : quiz-message 5,8 s, dictée rouge 5,2 s, demo Gmail stage 5,1 s, demo Word 5,0 s. Le style 1re vidéo ne marche que sur l'émotion école ; pour le travail, les mamans ou les messages, il retient le moins (3,2-3,4 s).
+- Premiers signes d'engagement : 1 partage sur la demo Gmail stage (1er partage d'un Reel FR depuis le 9/11) et 1 commentaire sur le carrousel astuces relire. Le carrousel a pourtant une portée très faible (20 personnes, 71 vues) : le carrousel sombre seul n'apporte pas de portée.
+- Mamans : le sketch cartoon (146 vues, 4,1 s) fait mieux que les présentations mamans (90-168 vues, 3,4-3,9 s). Pour les mamans, montrer une scène ou un quiz plutôt que du texte.
+- TikTok : les 10 posts du 23 au 29/11 sont tous en erreur « limite du compte Metricool ». Rien n'est sorti sur TikTok depuis le 10/11. Le robot Instagram publie parfois avec plusieurs heures de retard (jusqu'à 9 h) : comparer les heures de publication reste impossible pour l'instant.
+- Correction technique : le compte à rebours des quiz de 6 s affichait « 5,9999… » au début (quiz-message du 24/11 touché). Corrigé le 30/11.
+
 ## 8. Mix de la semaine (mis à jour chaque lundi)
 **Rythme (décision de Paolo, 8/11) : 10 posts par semaine.** 2 posts le lundi, le mercredi et le vendredi, 1 post les autres jours. Toujours avec voix off (sauf carrousels).
 Semaine du 6/11 : phase de découverte, chaque format testé au moins 2 fois.
@@ -167,3 +175,13 @@ Les posts « mamans » passent de préférence le soir (après les devoirs) ou l
   → Fait le 28/11 : 10 h `demo-gmail-stage` (voix 6/6, bulle d'explication corrigée). IG en direct, TikTok via Metricool. Pour mer 2/12 (voix demandées le 28/11) : 10 h `demo-word-lettre-motivation` (candidature, produit en action) ; 18 h `quiz-mot-carnet` (quiz mamans : meilleur format IG appliqué à la cible mamans).
   → Fait le 29/11 : 10 h `kin-pov-lire-voix-haute` (thème bleu, voix 6/6, appel à commenter à l'écran). IG en direct, TikTok via Metricool (accepté en attente). Relevé IG : demo Gmail stage 5,2 s dès le 1er jour, la demo confirme. Pour jeu 3/12 (voix demandées le 29/11) : `demo-notes-message-coloc` (demo, étudiants, sujet du quotidien).
 - Mamans : 2 posts (mer 18 h, ven 18 h). Répartition : 7 « ce qui marche » (émotion école, produit en action, quiz, mamans), 2 variantes (thème clair, carrousel), 1 pari (appel à commenter à l'écran).
+
+**Semaine du 30/11** (10 posts, voix off sur toutes les vidéos ; d'après l'analyse du 30/11 : plus de quiz, de demos et d'émotion école, moins de présentations texte hors école ; pas plus de 2 jours de suite le même format) :
+- Lun 30 : 10 h `quiz-invitation` (quiz, 70 %) ; 18 h `pres-heures-devoirs` (émotion école, sombre, 70 %).
+  → Fait le 30/11 : les deux, voix 3/3 et 6/6. IG en direct, TikTok via Metricool (accepté en attente).
+- Mar 1/12 : `demo-docs-expose` (demo école, 70 %).
+- Mer 2/12 : 10 h `demo-word-lettre-motivation` (demo candidature, 70 %) ; 18 h `quiz-mot-carnet` (quiz mamans, 20 % variante).
+- Jeu 3/12 : `kin-pov-tableau` (émotion école, kinetic sombre, appel « moi aussi » à l'écran : 2e test). Changé le 30/11 : la demo coloc passe à vendredi pour ne pas faire 3 jours de demo de suite.
+- Ven 4/12 : 10 h `quiz-mail-absence` (quiz étudiants, 70 %) ; 18 h `demo-notes-message-coloc` (demo étudiants, 70 %).
+- Sam 5 / Dim 6 : un carrousel « à garder » (pari : avec un appel au partage ou un partenaire, car le carrousel seul a eu peu de portée) et une émotion école ou mamans en scène (sketch flat, 1 max). Voix à demander mercredi.
+- Mamans : 1 à 2 posts (mer 18 h, + éventuellement le week-end). Répartition : 7 « ce qui marche » (quiz, demo, émotion école), 2 variantes (quiz mamans, POV tableau), 1 pari (carrousel).
