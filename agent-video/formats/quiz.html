@@ -57,7 +57,7 @@ function render(t){
   document.getElementById('stage').style.opacity=U.clamp(t/0.3,0,1);
   document.getElementById('q').style.transform=`scale(${U.pop((t-0.1)/0.35)})`;
   const c=document.getElementById('card'); c.style.opacity=t>=T.card?1:0; c.style.transform=`scale(${U.pop((t-T.card)/0.3)})`;
-  const clk=document.getElementById('clock'); const sec=T.c[1]-T.c[0];
+  const clk=document.getElementById('clock'); const sec=Math.round(T.c[1]-T.c[0]);
   clk.style.opacity=(t>=T.c[0]-0.2&&t<T.c[1]+0.4)?1:0;
   const k=U.clamp((t-T.c[0])/sec,0,1); document.getElementById('arc').setAttribute('stroke-dashoffset',540*k);
   document.getElementById('arc').setAttribute('stroke', k>0.66?'#E23B3B':'#1DB584');
