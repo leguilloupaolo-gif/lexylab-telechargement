@@ -667,26 +667,28 @@
  {
   "id": "sketch-examen-blanc",
   "format": "sketch",
-  "pilier": "situations",
-  "hypothese": "Une situation vécue + humour donne envie de partager",
+  "pilier": "emotion",
+  "hypothese": "Le sketch flat d'une scène vécue (révisions) retient mieux sur IG que le texte seul (sketch cartoon mamans 4,1 s vs présentations 3,2-3,4 s)",
   "params": {
    "caption": "En révision…",
    "hero_hair": "short",
    "friend_hair": "bun",
    "p1": "Je relis mes fiches pour l'examen…",
-   "p2": "Je comprends même plus ce que j'ai écrit 😵",
+   "p2": "Je comprends même plus ce que j'ai écrit…",
    "screen": "La [fotosintèse|photosynthèse] [produi|produit] de [loxigène|l'oxygène] grâce au [soleille|soleil].",
    "f1": "Essaie *LexyLab* pour tes fiches !",
    "f2": "Tu écris comme tu penses, il *corrige en direct*.",
    "f3": "Et tes notes restent *sur ton ordi*.",
-   "p3": "Mes fiches sont lisibles ! 🤩",
-   "f4": "Révise bien 💪",
-   "decor": "classe",
-   "style": "papier",
+   "p3": "Mes fiches sont lisibles !",
+   "f4": "Révise bien !",
+   "decor": "bibliotheque",
+   "style": "nuit",
    "rendu": "flat"
   },
-  "post_text": "Des fiches de révision enfin lisibles 📚 LexyLab corrige en direct pendant que tu écris.\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #lexylab #correcteur #orthographe",
-  "tiktok_title": "Je relis mes fiches pour l'examen…"
+  "post_text": "Tu relis tes fiches la veille de l'examen… et tu ne comprends plus ce que tu as écrit ? 📚\n\nLexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends. Et il marche hors ligne : tes notes restent sur ton ordi.\n\nTu as quel examen bientôt ? 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #etudiant #examens #revisions #lexylab",
+  "tiktok_title": "Je relis mes fiches pour l'examen…",
+  "cible": "eleves et etudiants",
+  "tiktok_text": "Tes fiches de révision, illisibles la veille de l'examen ? 📚 Tu as quel examen bientôt ? 👇 #dyslexie #dys #etudiant #examens #lexylab"
  },
  {
   "id": "sketch-whatsapp-famille",
