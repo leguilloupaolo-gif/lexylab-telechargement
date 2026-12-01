@@ -736,5 +736,27 @@
       "tiktok": 447240178
     },
     "instagram_file_id": "2026-11-30-pres-heures-devoirs"
+  },
+  {
+    "date": "2026-12-01",
+    "id": "demo-docs-expose",
+    "format": "demo",
+    "pilier": "demo",
+    "cible": "eleves et etudiants",
+    "hypothese": "Une demo dans Google Docs sur un exposé (sujet école) retient autant que la demo Word devoir (5,0 s sur IG)",
+    "raison_stats": "Sur IG, la demo garde un des meilleurs temps de visionnage (Gmail stage 5,1 s, Word devoir 5,0 s) contre 3,2-3,4 s pour le texte seul hors école ; sujet école (le plus fort sur IG). TikTok : aucune donnée depuis le 10/11.",
+    "decor": "-",
+    "style": "clair (fenêtre Google Docs)",
+    "rendu": "demo maquette",
+    "voix": "6/6",
+    "heures": {
+      "instagram": "10:00",
+      "tiktok": "10:00"
+    },
+    "fichier": "reseaux-sociaux/auto/2026-12-01-demo-docs-expose.mp4",
+    "metricool": {
+      "tiktok": 448910669
+    },
+    "instagram_file_id": "2026-12-01-demo-docs-expose"
   }
 ]

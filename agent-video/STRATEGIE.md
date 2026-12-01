@@ -180,6 +180,7 @@ Les posts « mamans » passent de préférence le soir (après les devoirs) ou l
 - Lun 30 : 10 h `quiz-invitation` (quiz, 70 %) ; 18 h `pres-heures-devoirs` (émotion école, sombre, 70 %).
   → Fait le 30/11 : les deux, voix 3/3 et 6/6. IG en direct, TikTok via Metricool (accepté en attente).
 - Mar 1/12 : `demo-docs-expose` (demo école, 70 %).
+  → Fait le 1/12 : 10 h `demo-docs-expose` (voix 6/6). IG en direct, TikTok via Metricool (accepté en attente ; les posts TikTok du 29-30/11 sont encore en erreur « limite du compte »). Voix prêtes jusqu'à dim 6 : prévu sam 5 carrousel clair `car-mamans-signes` (2e post mamans, appel au partage) et dim 6 `sketch-examen-blanc` (rendu flat, décor bibliothèque, style nuit, voix 7/7).
 - Mer 2/12 : 10 h `demo-word-lettre-motivation` (demo candidature, 70 %) ; 18 h `quiz-mot-carnet` (quiz mamans, 20 % variante).
 - Jeu 3/12 : `kin-pov-tableau` (émotion école, kinetic sombre, appel « moi aussi » à l'écran : 2e test). Changé le 30/11 : la demo coloc passe à vendredi pour ne pas faire 3 jours de demo de suite.
 - Ven 4/12 : 10 h `quiz-mail-absence` (quiz étudiants, 70 %) ; 18 h `demo-notes-message-coloc` (demo étudiants, 70 %).
