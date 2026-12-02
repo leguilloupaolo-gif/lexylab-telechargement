@@ -758,5 +758,49 @@
       "tiktok": 448910669
     },
     "instagram_file_id": "2026-12-01-demo-docs-expose"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "demo-word-lettre-motivation",
+    "format": "demo",
+    "pilier": "demo",
+    "cible": "etudiants et adultes au travail",
+    "hypothese": "Une demo produit sur un sujet candidature (le sujet adulte qui marche le mieux : CV, job étudiant) retient mieux que les présentations travail en texte seul (4,0 s)",
+    "raison_stats": "TikTok (relevé 2/12) : la demo Docs exposé du 1/12, 1er post sorti depuis le 10/11, fait 1 447 vues et 48 likes en 1 jour (2 fois l'ancienne moyenne TikTok) : on refait une demo. IG : la demo retient parmi les mieux (Gmail stage 5,1 s, Word devoir 5,0 s) ; candidature = meilleur sujet adulte (job étudiant 161 vues, mail travail 178). Plan du mix (mer 2, 70 %).",
+    "decor": "-",
+    "style": "clair (fenêtre Word)",
+    "rendu": "demo maquette",
+    "voix": "6/6",
+    "heures": {
+      "instagram": "10:00",
+      "tiktok": "10:00"
+    },
+    "fichier": "reseaux-sociaux/auto/2026-12-02-demo-word-lettre-motivation.mp4",
+    "metricool": {
+      "tiktok": 450519391
+    },
+    "instagram_file_id": "2026-12-02-demo-word-lettre-motivation"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "quiz-mot-carnet",
+    "format": "quiz",
+    "pilier": "mamans",
+    "cible": "mamans",
+    "hypothese": "Le quiz (meilleur temps IG : 5,8 s) sur un mot d'excuse à l'école retient mieux les mamans que les présentations mamans en texte (3,5-3,9 s)",
+    "raison_stats": "IG (relevé 2/12) : le quiz garde le meilleur temps moyen (quiz-message 5,8 s, quiz-invitation 4,4 s + 1 commentaire) alors que les présentations mamans en texte restent à 3,4-3,9 s ; on applique le format gagnant à la cible mamans (20 % variante). Le soir, après les devoirs. Mamans : 1er post sur les 7 derniers jours (plafond 3/10 respecté).",
+    "decor": "-",
+    "style": "fond bleu clair",
+    "rendu": "quiz",
+    "voix": "3/3",
+    "heures": {
+      "instagram": "18:00",
+      "tiktok": "18:00"
+    },
+    "fichier": "reseaux-sociaux/auto/2026-12-02-quiz-mot-carnet.mp4",
+    "metricool": {
+      "tiktok": 450519401
+    },
+    "instagram_file_id": "2026-12-02-quiz-mot-carnet"
   }
 ]

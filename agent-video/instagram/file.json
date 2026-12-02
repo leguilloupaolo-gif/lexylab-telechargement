@@ -285,5 +285,25 @@
   "statut": "publie",
   "media_id": "17884706190631019",
   "publie_le": "2026-12-01T19:16:41+00:00"
+ },
+ {
+  "id": "2026-12-02-demo-word-lettre-motivation",
+  "quand": "2026-12-02T10:00:00+01:00",
+  "type": "REEL",
+  "media": [
+   "https://raw.githubusercontent.com/leguilloupaolo-gif/lexylab-telechargement/main/reseaux-sociaux/auto/2026-12-02-demo-word-lettre-motivation.mp4"
+  ],
+  "legende": "Ta lettre de motivation est prête… mais tu as peur qu'on ne voie que les fautes ? 😅\n\nLexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends. Il explique certaines règles, et marche dans Word, Google Docs et Gmail, sur Mac et Windows.\n\nTu postules pour quoi en ce moment ? 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #candidature #lettredemotivation #emploi #lexylab",
+  "statut": "a_publier"
+ },
+ {
+  "id": "2026-12-02-quiz-mot-carnet",
+  "quand": "2026-12-02T18:00:00+01:00",
+  "type": "REEL",
+  "media": [
+   "https://raw.githubusercontent.com/leguilloupaolo-gif/lexylab-telechargement/main/reseaux-sociaux/auto/2026-12-02-quiz-mot-carnet.mp4"
+  ],
+  "legende": "Ce mot pour l'école a 5 fautes. Tu les vois ? 🔍\n\nÉcris ton score en commentaire : 1, 2, 3, 4 ou 5 👇\n\nUn mot à la maîtresse, un message aux autres parents… LexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends.\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #mamandys #parentsdys #dys #quiz #orthographe #lexylab",
+  "statut": "a_publier"
  }
 ]
