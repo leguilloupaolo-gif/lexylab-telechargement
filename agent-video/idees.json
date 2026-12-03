@@ -2409,5 +2409,90 @@
   "post_text": "Ce mail au prof a 5 fautes. Tu les vois ? 🔍\n\nÉcris ton score en commentaire : 1, 2, 3, 4 ou 5 👇\n\nLexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends. Dans Gmail, Outlook et Word.\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #etudiant #quiz #orthographe #lexylab",
   "tiktok_title": "5 fautes dans un mail au prof",
   "tiktok_text": "Ce mail au prof a 5 fautes 🔍 Ton score en commentaire 👇 #dyslexie #dys #etudiant #quiz #lexylab"
+ },
+ {
+  "id": "demo-docs-fiche-revision",
+  "format": "demo",
+  "pilier": "demo",
+  "cible": "eleves et etudiants",
+  "hypothese": "Une demo sur un sujet de saison (fiches de révision avant les examens) confirme le bon départ de la demo sur TikTok (exposé 1 447 vues) et retient sur IG comme les demos école",
+  "params": {
+   "hook": "Tes examens approchent,\net tes fiches sont *pleines de fautes* ?",
+   "app": "docs",
+   "title": "Fiche de révision",
+   "screen": "Pour l'examen, je dois [révisé|réviser] les [chapitre|chapitres] 3 et 4 [é|et] refaire tous les [exercice|exercices].",
+   "explain": "« réviser » : après « je dois », on écrit *« -er »*.",
+   "subs": [
+    "Tu écris tes fiches…",
+    "Les fautes sont *soulignées*",
+    "LexyLab t'explique la règle",
+    "Un clic, c'est corrigé",
+    "Tes fiches sont prêtes"
+   ],
+   "badge": "✓ Fiche prête",
+   "music": "calme"
+  },
+  "post_text": "Tes examens approchent et tes fiches de révision sont pleines de fautes ? 😅\n\nLexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends. Il explique certaines règles, et marche dans Google Docs et Word.\n\nTu révises quelle matière en ce moment ? 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #etudiant #revisions #examens #lexylab",
+  "tiktok_title": "Des fiches de révision sans fautes",
+  "tiktok_text": "Tes examens approchent et tes fiches sont pleines de fautes ? 😅 Tu révises quoi ? 👇 #dyslexie #dys #etudiant #lexylab"
+ },
+ {
+  "id": "pres-bulletin-peut-mieux-faire",
+  "format": "presentation",
+  "pilier": "emotion",
+  "cible": "eleves et etudiants",
+  "hypothese": "Un 3e souvenir d'école dans le style 1re vidéo (après dictée rouge 5,2 s et heures de devoirs 5,5 s) confirme que l'émotion école est le seul sujet où ce style retient bien",
+  "params": {
+   "theme": "sombre",
+   "music": "calme",
+   "scenes": [
+    {
+     "type": "texte",
+     "lignes": [
+      "Sur ton bulletin,",
+      "toujours la même phrase :",
+      "~Peut mieux faire~"
+     ]
+    },
+    {
+     "type": "texte",
+     "taille": "m",
+     "lignes": [
+      "Alors que tu donnais",
+      "*tout ce que tu avais.*"
+     ]
+    },
+    {
+     "type": "editeur",
+     "titre": "Tu écris comme tu entends…",
+     "ecran": "J'ai [apri|appris] toute la [leson|leçon] [ier|hier] soir."
+    },
+    {
+     "type": "logo",
+     "avant": "Aujourd'hui, il y a :"
+    },
+    {
+     "type": "liste",
+     "titre": "*Pensé pour la dyslexie*",
+     "items": [
+      "Souligne les fautes *en direct*",
+      "Explique *certaines fautes*",
+      "Marche *hors ligne*"
+     ]
+    },
+    {
+     "type": "cta",
+     "lignes": [
+      "Tu faisais déjà",
+      "*de ton mieux.*"
+     ],
+     "sub": "Mac et Windows",
+     "bouton": "Lien en bio"
+    }
+   ]
+  },
+  "post_text": "« Peut mieux faire. » Toujours la même phrase sur ton bulletin, alors que tu donnais tout ce que tu avais.\n\nAujourd'hui, LexyLab souligne les fautes en direct, même quand tu écris les mots comme tu les entends. Il explique certaines fautes et marche hors ligne.\n\nC'était quoi, la remarque de bulletin qui t'a le plus marqué ? 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #ecole #bulletin #souvenirsdecole #lexylab",
+  "tiktok_title": "« Peut mieux faire »",
+  "tiktok_text": "« Peut mieux faire »… alors que tu faisais déjà de ton mieux 😶 👇 #dyslexie #dys #ecole #lexylab"
  }
 ]
