@@ -824,5 +824,49 @@
    "tiktok": 452070584
   },
   "instagram_file_id": "2026-12-03-kin-pov-tableau"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "quiz-mail-absence",
+  "fichier": "reseaux-sociaux/auto/2026-12-04-quiz-mail-absence.mp4",
+  "format": "quiz",
+  "pilier": "engagement",
+  "cible": "eleves et etudiants",
+  "hypothese": "Un quiz sur un mail d'absence au prof (sujet étudiant) garde le niveau des quiz du quotidien (5,8 s) et fait commenter le score",
+  "raison_stats": "Relevé 4/12, IG : le quiz reste en tête du temps moyen (quiz-message 5,8 s, quiz mot carnet 4,9 s, quiz courses 180 vues = meilleures vues des 14 jours). TikTok : quiz mot carnet 666 vues, au niveau du plancher (~650). Format différent du post d'hier (kinetic). 10 h = meilleure heure du vendredi sur IG (6734) et TikTok (1379).",
+  "decor": "-",
+  "style": "quiz clair",
+  "rendu": "carte message + compte à rebours",
+  "heures": {
+   "instagram": "10:00",
+   "tiktok": "10:00"
+  },
+  "voix": "3/3",
+  "metricool": {
+   "tiktok": 453649032
+  },
+  "instagram_file_id": "2026-12-04-quiz-mail-absence"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "demo-notes-message-coloc",
+  "fichier": "reseaux-sociaux/auto/2026-12-04-demo-notes-message-coloc.mp4",
+  "format": "demo",
+  "pilier": "demo",
+  "cible": "eleves et etudiants",
+  "hypothese": "Une demo produit sur un message du quotidien (colocation) retient aussi bien que les demos école/candidature (5,0-5,2 s sur IG), et élargit les sujets étudiants",
+  "raison_stats": "Relevé 4/12, TikTok : la demo Docs exposé est de loin le meilleur post (1 691 vues, 53 likes, 2,6 fois les autres). On refait de la demo sur TikTok avec un sujet du quotidien étudiant. Sur IG les 2 dernières demos retiennent mal (2,6-2,9 s) contre 5,0-5,1 s pour Word devoir et Gmail stage : test d'un sujet léger. 18 h = meilleure heure du soir TikTok (1222), IG correct (4418).",
+  "decor": "-",
+  "style": "clair (fenêtre Notes)",
+  "rendu": "demo maquette",
+  "heures": {
+   "instagram": "18:00",
+   "tiktok": "18:00"
+  },
+  "voix": "6/6",
+  "metricool": {
+   "tiktok": 453649048
+  },
+  "instagram_file_id": "2026-12-04-demo-notes-message-coloc"
  }
 ]
