@@ -402,3 +402,12 @@ voix/pres-bulletin-peut-mieux-faire-2.m4a|Tu écris comme tu entends. J'ai appri
 voix/pres-bulletin-peut-mieux-faire-3.m4a|Aujourd'hui, il y a LexyLab.|principale
 voix/pres-bulletin-peut-mieux-faire-4.m4a|Pensé pour la dyslexie, il souligne les fautes en direct, explique certaines fautes, et marche hors ligne.|principale
 voix/pres-bulletin-peut-mieux-faire-5.m4a|Tu faisais déjà de ton mieux. Sur Mac et Windows.|principale
+voix/quiz-mail-reunion-q.m4a|Ce mail à ses collègues a cinq fautes. Tu les vois ?|principale
+voix/quiz-mail-reunion-a.m4a|LexyLab les a toutes trouvées.|principale
+voix/quiz-mail-reunion-c.m4a|Tu en as trouvé combien ? Dis-le en commentaire.|principale
+voix/demo-gmail-rdv-logopede-hook.m4a|Un mail à la logopède de ton enfant… et les fautes ?|principale
+voix/demo-gmail-rdv-logopede-s0.m4a|Tu écris ton mail…|principale
+voix/demo-gmail-rdv-logopede-s1.m4a|Les fautes sont soulignées.|principale
+voix/demo-gmail-rdv-logopede-s2.m4a|LexyLab t'explique la règle.|principale
+voix/demo-gmail-rdv-logopede-s3.m4a|Un clic, c'est corrigé.|principale
+voix/demo-gmail-rdv-logopede-s4.m4a|Ton mail est prêt.|principale

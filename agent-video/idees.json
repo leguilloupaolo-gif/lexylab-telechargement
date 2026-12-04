@@ -2494,5 +2494,49 @@
   "post_text": "« Peut mieux faire. » Toujours la même phrase sur ton bulletin, alors que tu donnais tout ce que tu avais.\n\nAujourd'hui, LexyLab souligne les fautes en direct, même quand tu écris les mots comme tu les entends. Il explique certaines fautes et marche hors ligne.\n\nC'était quoi, la remarque de bulletin qui t'a le plus marqué ? 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #ecole #bulletin #souvenirsdecole #lexylab",
   "tiktok_title": "« Peut mieux faire »",
   "tiktok_text": "« Peut mieux faire »… alors que tu faisais déjà de ton mieux 😶 👇 #dyslexie #dys #ecole #lexylab"
+ },
+ {
+  "id": "quiz-mail-reunion",
+  "format": "quiz",
+  "pilier": "engagement",
+  "cible": "adultes au travail",
+  "hypothese": "Le quiz (meilleur temps moyen IG, 4,4 à 5,8 s) appliqué à un mail de travail fait remonter la cible adultes, la plus basse en texte seul",
+  "params": {
+   "question": "Ce mail à ses collègues a *5 fautes*.\nTu les vois ? 🔍",
+   "sentence": "Bonjour à tous, je vous [envoi|envoie] le [conte|compte] rendu de la [réunyon|réunion]. Je reste [disponnible|disponible] pour en [parlé|parler].",
+   "seconds": 6,
+   "cta": "Tu en as trouvé combien ?\nDis-le en commentaire 👇",
+   "answer": "LexyLab les a *toutes* trouvées."
+  },
+  "post_text": "Ce mail à ses collègues a 5 fautes. Tu les vois ? 🔍\n\nÉcris ton score en commentaire : 1, 2, 3, 4 ou 5 👇\n\nAu travail, un mail avec des fautes, ça stresse. LexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends. Dans Outlook, Gmail et Word.\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #travail #quiz #orthographe #lexylab",
+  "tiktok_title": "5 fautes dans un mail de travail",
+  "tiktok_text": "Ce mail de travail a 5 fautes 🔍 Ton score en commentaire 👇 #dyslexie #dys #travail #quiz #lexylab"
+ },
+ {
+  "id": "demo-gmail-rdv-logopede",
+  "format": "demo",
+  "pilier": "mamans",
+  "cible": "mamans",
+  "hypothese": "Une demo produit (format qui fait le plus de vues sur TikTok, 1 691 pour l'exposé) sur un mail de maman (rendez-vous chez la logopède) retient mieux les mamans que le texte seul",
+  "params": {
+   "hook": "Un mail à la logopède\nde ton enfant… et *les fautes* ?",
+   "app": "gmail",
+   "to": "Cabinet de logopédie",
+   "subject": "Rendez-vous",
+   "screen": "Bonjour Madame, je voudrais [prandre|prendre] un rendez-vous pour mon fils. Il est [disponnible|disponible] le mercredi [aprè-midi|après-midi]. Merci [boucoup|beaucoup] !",
+   "explain": "« prendre » : ici, le son « an » s'écrit *« en »*.",
+   "subs": [
+    "Tu écris ton mail…",
+    "Les fautes sont *soulignées*",
+    "LexyLab t'explique la règle",
+    "Un clic, c'est corrigé",
+    "Ton mail est prêt"
+   ],
+   "badge": "✓ Mail prêt",
+   "music": "calme"
+  },
+  "post_text": "Un mail à la logopède, et toi aussi tu le relis trois fois avant de l'envoyer ? Tu n'es pas la seule.\n\nLexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends. Il explique certaines règles, et marche dans Gmail, Outlook et Word, sur Mac et Windows.\n\nEt toi, c'est quel mail qui te fait le plus douter ? 👇\nPartage à une maman qui comprendra 💚\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #mamandys #parentsdys #enfantdys #dys #logopedie #lexylab",
+  "tiktok_title": "Un mail à la logopède sans fautes",
+  "tiktok_text": "Un mail à la logopède, tu le relis 3 fois ? Tu n'es pas la seule 💚 #dyslexie #mamandys #dys #lexylab"
  }
 ]
