@@ -411,3 +411,9 @@ voix/demo-gmail-rdv-logopede-s1.m4a|Les fautes sont soulignées.|principale
 voix/demo-gmail-rdv-logopede-s2.m4a|LexyLab t'explique la règle.|principale
 voix/demo-gmail-rdv-logopede-s3.m4a|Un clic, c'est corrigé.|principale
 voix/demo-gmail-rdv-logopede-s4.m4a|Ton mail est prêt.|principale
+voix/kin-pov-recopier-devoirs-0.m4a|Point de vue : t'es dys, et la cloche va sonner.|principale
+voix/kin-pov-recopier-devoirs-1.m4a|Le prof dicte les devoirs pour demain.|principale
+voix/kin-pov-recopier-devoirs-2.m4a|Tu écris vite. Trop vite. Les lettres se mélangent.|principale
+voix/kin-pov-recopier-devoirs-3.m4a|Le soir, tu ne sais plus relire ton propre cahier.|principale
+voix/kin-pov-recopier-devoirs-4.m4a|Aujourd'hui, un correcteur pensé pour la dyslexie existe. Il souligne les fautes en direct, sur l'ordi.|principale
+voix/kin-pov-recopier-devoirs-5.m4a|Et toi, tu faisais comment ? Écris A, si tu appelais un copain. Ou B, si tu devinais.|principale

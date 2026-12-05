@@ -554,7 +554,7 @@
   "format": "presentation",
   "type": "carrousel",
   "pilier": "mamans",
-  "hypothese": "Un carrousel pratique pour les mamans est sauvegardé",
+  "hypothese": "Un carrousel clair « à garder » pour les mamans, avec l'appel à enregistrer et à partager écrit à l'écran, obtient des sauvegardes et des partages (0 sur presque tous les posts) ; 1er test du carrousel en mode photo sur TikTok",
   "params": {
    "theme": "clair",
    "scenes": [
@@ -564,7 +564,7 @@
       "Maman d'un enfant *dys* ?",
       "4 phrases qui font du bien"
      ],
-     "sub": "Glisse →"
+     "sub": "Enregistre-les pour les soirs de devoirs"
     },
     {
      "type": "texte",
@@ -608,12 +608,14 @@
       "LexyLab aide ton enfant",
       "à écrire *en autonomie*."
      ],
-     "sub": "Mac et Windows · lien en bio"
+     "sub": "Partage à une maman qui en a besoin"
     }
    ]
   },
   "post_text": "Maman d'un enfant dys ? 4 phrases qui font du bien 💚 Enregistre-les, et partage à une maman qui en a besoin.\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #lexylab #correcteur #mamandys #parentsdys",
-  "tiktok_title": "4 phrases qui font du bien à un enfant dys"
+  "tiktok_title": "4 phrases qui font du bien à un enfant dys",
+  "cible": "mamans",
+  "tiktok_text": "4 phrases qui font du bien à un enfant dys 💚 Enregistre-les, et partage à une maman qui en a besoin. #dyslexie #mamandys #parentsdys #dys #lexylab"
  },
  {
   "id": "kin-mamans-astuces-devoirs",
@@ -2538,5 +2540,46 @@
   "post_text": "Un mail à la logopède, et toi aussi tu le relis trois fois avant de l'envoyer ? Tu n'es pas la seule.\n\nLexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends. Il explique certaines règles, et marche dans Gmail, Outlook et Word, sur Mac et Windows.\n\nEt toi, c'est quel mail qui te fait le plus douter ? 👇\nPartage à une maman qui comprendra 💚\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #mamandys #parentsdys #enfantdys #dys #logopedie #lexylab",
   "tiktok_title": "Un mail à la logopède sans fautes",
   "tiktok_text": "Un mail à la logopède, tu le relis 3 fois ? Tu n'es pas la seule 💚 #dyslexie #mamandys #dys #lexylab"
+ },
+ {
+  "id": "kin-pov-recopier-devoirs",
+  "format": "kinetic",
+  "pilier": "emotion",
+  "cible": "eleves et etudiants",
+  "hypothese": "Un souvenir d'école (recopier les devoirs avant la cloche) en kinetic thème bleu, avec un appel à commenter en choix A/B (au lieu de « moi aussi », 0 commentaire en 2 tests), fait plus commenter",
+  "params": {
+   "theme": "bleu",
+   "music": "tension",
+   "slides": [
+    {
+     "text": "POV : t'es dys et la cloche va sonner",
+     "size": "l"
+    },
+    {
+     "text": "Le prof dicte *les devoirs* pour demain.",
+     "size": "l"
+    },
+    {
+     "text": "Tu écris vite. *Trop vite*. Les lettres se mélangent.",
+     "size": "l"
+    },
+    {
+     "text": "Le soir, tu ne sais *plus relire* ton propre cahier.",
+     "size": "l"
+    },
+    {
+     "text": "Aujourd'hui, un correcteur pensé *pour la dyslexie* existe.",
+     "sub": "Il souligne les fautes en direct, sur l'ordi.",
+     "size": "m"
+    },
+    {
+     "text": "Et toi ? Écris *A* : j'appelais un copain. *B* : je devinais.",
+     "size": "m"
+    }
+   ]
+  },
+  "post_text": "POV : t'es dys et le prof dicte les devoirs juste avant la cloche.\n\nTu écris vite, trop vite. Les lettres se mélangent. Et le soir, tu n'arrives plus à relire ton propre cahier.\n\nAujourd'hui, LexyLab souligne les fautes en direct quand tu écris sur l'ordi, même quand tu écris les mots comme tu les entends.\n\nEt toi, tu faisais comment ? Écris A (j'appelais un copain) ou B (je devinais) en commentaire 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dys #dysorthographie #ecole #souvenirsdecole #devoirs #lexylab",
+  "tiktok_title": "POV : recopier les devoirs avant la cloche",
+  "tiktok_text": "POV : recopier les devoirs avant la cloche 😅 Toi, c'était A (j'appelais un copain) ou B (je devinais) ? 👇 #dyslexie #dys #ecole #lexylab"
  }
 ]
