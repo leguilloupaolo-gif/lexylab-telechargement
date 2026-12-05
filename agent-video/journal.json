@@ -868,5 +868,27 @@
    "tiktok": 453649048
   },
   "instagram_file_id": "2026-12-04-demo-notes-message-coloc"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "car-mamans-signes",
+  "fichier": "reseaux-sociaux/auto/2026-12-05-car-mamans-signes/",
+  "format": "carrousel",
+  "pilier": "mamans",
+  "cible": "mamans",
+  "hypothese": "Un carrousel clair « à garder » pour les mamans, avec l'appel à enregistrer et à partager écrit à l'écran, obtient des sauvegardes et des partages (0 sur presque tous les posts) ; 1er test du carrousel en mode photo sur TikTok",
+  "raison_stats": "Relevé 5/12 : partages et sauvegardes restent à ~0 sur tous les Reels, et l'appel « moi aussi » n'a eu aucun commentaire en 2 tests ; il faut un contenu « à garder ». Le 1er carrousel (sombre, astuces relire) a eu 1 commentaire mais peu de portée : on change de thème (clair), de cible et on écrit l'appel à enregistrer/partager à l'écran. Pari de la semaine (10 %). Mamans : 2e post sur 7 jours (plafond 3 respecté). 1er carrousel photo sur TikTok. Pas de voix (carrousel) ; des vidéos avec voix étaient prêtes, c'est un choix, pas un repli.",
+  "decor": "-",
+  "style": "clair",
+  "rendu": "carrousel presentation clair, 6 images",
+  "voix": "aucune (carrousel)",
+  "heures": {
+   "instagram": "10:00",
+   "tiktok": "10:00"
+  },
+  "metricool": {
+   "tiktok": 455097799
+  },
+  "instagram": "file.json : 2026-12-05-car-mamans-signes (robot GitHub)"
  }
 ]

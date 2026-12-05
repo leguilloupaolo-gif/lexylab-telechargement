@@ -345,5 +345,20 @@
   "statut": "publie",
   "media_id": "17953664688357642",
   "publie_le": "2026-12-04T18:16:37+00:00"
+ },
+ {
+  "id": "2026-12-05-car-mamans-signes",
+  "quand": "2026-12-05T10:00:00+01:00",
+  "type": "CARROUSEL",
+  "media": [
+   "https://raw.githubusercontent.com/leguilloupaolo-gif/lexylab-telechargement/main/reseaux-sociaux/auto/2026-12-05-car-mamans-signes/car-mamans-signes-1.jpg",
+   "https://raw.githubusercontent.com/leguilloupaolo-gif/lexylab-telechargement/main/reseaux-sociaux/auto/2026-12-05-car-mamans-signes/car-mamans-signes-2.jpg",
+   "https://raw.githubusercontent.com/leguilloupaolo-gif/lexylab-telechargement/main/reseaux-sociaux/auto/2026-12-05-car-mamans-signes/car-mamans-signes-3.jpg",
+   "https://raw.githubusercontent.com/leguilloupaolo-gif/lexylab-telechargement/main/reseaux-sociaux/auto/2026-12-05-car-mamans-signes/car-mamans-signes-4.jpg",
+   "https://raw.githubusercontent.com/leguilloupaolo-gif/lexylab-telechargement/main/reseaux-sociaux/auto/2026-12-05-car-mamans-signes/car-mamans-signes-5.jpg",
+   "https://raw.githubusercontent.com/leguilloupaolo-gif/lexylab-telechargement/main/reseaux-sociaux/auto/2026-12-05-car-mamans-signes/car-mamans-signes-6.jpg"
+  ],
+  "legende": "Maman d'un enfant dys ? 4 phrases qui font du bien 💚 Enregistre-les, et partage à une maman qui en a besoin.\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #lexylab #correcteur #mamandys #parentsdys",
+  "statut": "a_publier"
  }
 ]
