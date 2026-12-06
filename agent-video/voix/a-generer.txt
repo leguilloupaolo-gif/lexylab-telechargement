@@ -417,3 +417,6 @@ voix/kin-pov-recopier-devoirs-2.m4a|Tu écris vite. Trop vite. Les lettres se m�
 voix/kin-pov-recopier-devoirs-3.m4a|Le soir, tu ne sais plus relire ton propre cahier.|principale
 voix/kin-pov-recopier-devoirs-4.m4a|Aujourd'hui, un correcteur pensé pour la dyslexie existe. Il souligne les fautes en direct, sur l'ordi.|principale
 voix/kin-pov-recopier-devoirs-5.m4a|Et toi, tu faisais comment ? Écris A, si tu appelais un copain. Ou B, si tu devinais.|principale
+voix/quiz-groupe-revision-q.m4a|Ce message au groupe de révision a cinq fautes. Tu les vois ?|principale
+voix/quiz-groupe-revision-a.m4a|LexyLab les a toutes trouvées.|principale
+voix/quiz-groupe-revision-c.m4a|Tu en as trouvé combien ? Dis-le en commentaire.|principale

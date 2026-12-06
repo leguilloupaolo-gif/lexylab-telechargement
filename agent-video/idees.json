@@ -2581,5 +2581,22 @@
   "post_text": "POV : t'es dys et le prof dicte les devoirs juste avant la cloche.\n\nTu écris vite, trop vite. Les lettres se mélangent. Et le soir, tu n'arrives plus à relire ton propre cahier.\n\nAujourd'hui, LexyLab souligne les fautes en direct quand tu écris sur l'ordi, même quand tu écris les mots comme tu les entends.\n\nEt toi, tu faisais comment ? Écris A (j'appelais un copain) ou B (je devinais) en commentaire 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dys #dysorthographie #ecole #souvenirsdecole #devoirs #lexylab",
   "tiktok_title": "POV : recopier les devoirs avant la cloche",
   "tiktok_text": "POV : recopier les devoirs avant la cloche 😅 Toi, c'était A (j'appelais un copain) ou B (je devinais) ? 👇 #dyslexie #dys #ecole #lexylab"
+ },
+ {
+  "id": "quiz-groupe-revision",
+  "format": "quiz",
+  "pilier": "engagement",
+  "cible": "eleves et etudiants",
+  "hypothese": "Le quiz garde le meilleur temps moyen IG (quiz-mail-absence 6,5 s) ; un message du quotidien étudiant en période d'examens prolonge ce succès",
+  "params": {
+   "question": "Ce message au groupe de révision a *5 fautes*.\nTu les vois ? 🔍",
+   "sentence": "Salut, on se [retrouv|retrouve] à la [bibliotèque|bibliothèque] [demin|demain] pour [révisé|réviser] l'[égzamen|examen] ?",
+   "seconds": 6,
+   "cta": "Tu en as trouvé combien ?\nDis-le en commentaire 👇",
+   "answer": "LexyLab les a *toutes* trouvées."
+  },
+  "post_text": "Ce message au groupe de révision a 5 fautes. Tu les vois ? 🔍\n\nÉcris ton score en commentaire : 1, 2, 3, 4 ou 5 👇\n\nPendant les examens, même un petit message te fait douter. LexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends.\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #etudiant #examens #quiz #lexylab",
+  "tiktok_title": "5 fautes dans un message de révision",
+  "tiktok_text": "Ce message au groupe de révision a 5 fautes 🔍 Ton score en commentaire 👇 #dyslexie #dys #etudiant #quiz #lexylab"
  }
 ]
