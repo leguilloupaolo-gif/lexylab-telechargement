@@ -890,5 +890,27 @@
    "tiktok": 455097799
   },
   "instagram": "file.json : 2026-12-05-car-mamans-signes (robot GitHub)"
+ },
+ {
+  "date": "2026-12-06",
+  "id": "sketch-examen-blanc",
+  "fichier": "reseaux-sociaux/auto/2026-12-06-sketch-examen-blanc.mp4",
+  "format": "sketch",
+  "pilier": "emotion",
+  "cible": "eleves et etudiants",
+  "hypothese": "Le sketch flat d'une scène vécue (révisions) retient mieux sur IG que le texte seul (sketch cartoon mamans 4,1 s vs présentations 3,2-3,4 s)",
+  "raison_stats": "Relevé 6/12 : sur IG, ce qui retient le mieux est la scène vécue ou le produit en action (quiz 6,5 s, demo coloc 5,0 s, émotion école 5,6 s), le texte seul le moins (3,2-3,4 s) ; le sketch cartoon mamans a fait 4,1 s, mieux que les présentations mamans. Sujet de saison (examens), cible étudiants (2 posts mamans sur 7 jours, plafond respecté). 1 sketch cette semaine (max 1), rendu flat. Casse la série quiz/demo/carrousel des jours précédents. Sur TikTok, le sujet école/étudiant reste dans le plateau ~650 vues, la demo exposé (1 691) est devant.",
+  "decor": "bibliotheque",
+  "style": "nuit",
+  "rendu": "flat",
+  "voix": "7/7",
+  "heures": {
+   "instagram": "10:00",
+   "tiktok": "10:00"
+  },
+  "metricool": {
+   "tiktok": 456103452
+  },
+  "instagram": "file.json : 2026-12-06-sketch-examen-blanc (robot GitHub)"
  }
 ]
