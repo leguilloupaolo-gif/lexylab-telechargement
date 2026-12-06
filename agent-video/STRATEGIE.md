@@ -117,6 +117,14 @@ mais on ne fait jamais passer un dessin ou une maquette pour l'appli réelle.
 - TikTok : les 10 posts du 23 au 29/11 sont tous en erreur « limite du compte Metricool ». Rien n'est sorti sur TikTok depuis le 10/11. Le robot Instagram publie parfois avec plusieurs heures de retard (jusqu'à 9 h) : comparer les heures de publication reste impossible pour l'instant.
 - Correction technique : le compte à rebours des quiz de 6 s affichait « 5,9999… » au début (quiz-message du 24/11 touché). Corrigé le 30/11.
 
+**Analyse complète du 6/12/2026 (publications en pause, demande du fondateur)** (Metricool du 15/10 au 6/12, 66 publications) :
+- Instagram en baisse : Reels FR 338 vues et 6,8 s en octobre, puis 188 (5-10/11), 160 (18-24/11), 125 (25/11-1/12), 128 (2-4/12). Abonnés IG bloqués à 50 depuis le 20/11, TikTok à 9.
+- TikTok : plus de la moitié des vidéos entre 650 et 790 vues quel que soit le format ; seules 2 vidéos dépassent 1 500 (fondateur 16/10, demo exposé 1/12).
+- Ce qui marche : scène d'école vécue avec une phrase entendue (« fais plus attention », dictée, groupe de classe : 8-9 s regardées), urgence scolaire + demo sur TikTok, relais d'un partenaire (carrousel Irlande 1 493 vues, 7 abonnés).
+- Ce qui ne marche pas : présentations texte (136 vues, 4,0 s), carrousels FR (montrés à 19-42 personnes), sujets travail/messages, cible logopèdes, appels « moi aussi » / « ton score ».
+- Cause principale mesurée : 4,4 s regardées en moyenne pour des vidéos de 20 à 39 s ; LexyLab arrive trop tard.
+- Rapport complet et plan de reprise proposé (4 posts/semaine, contrôle avant chaque post, seuils chiffrés) : doc « Réseaux sociaux LexyLab : ce qui marche et ce qui ne marche pas ». **Ne rien republier avant l'accord du fondateur.**
+
 ## 8. Mix de la semaine (mis à jour chaque lundi)
 **Rythme (décision de Paolo, 8/11) : 10 posts par semaine.** 2 posts le lundi, le mercredi et le vendredi, 1 post les autres jours. Toujours avec voix off (sauf carrousels).
 Semaine du 6/11 : phase de découverte, chaque format testé au moins 2 fois.
