@@ -11,6 +11,7 @@ Noms de fichiers (lus automatiquement par les formats) :
   demo    : <id>-hook, -s0 … -s4   (accroche + sous-titres)
   quiz    : <id>-q, -a, -c          (question, réponse, appel à commenter)
   capture : <id>-hook, -p<plan>-s<n>
+  fruits  : <id>-s<n> (une voix par scène ; Pomme et narrateur = voix principale, madame Poire = voix seconde), <id>-fin
   presentation (vidéo) : <id>-<n> (n = numéro de scène) ; les carrousels n'ont pas de voix
 Format d'une ligne : voix/<fichier>.m4a|texte|principale, seconde (2e personnage d'un sketch) ou en (post en anglais)
 Tu peux ensuite retoucher les textes à la main dans a-generer.txt (prononciation, rythme).
@@ -68,6 +69,11 @@ def lines_for(idea):
             if sc.get("type") == "duel": parts += [sc["ko"]["titre"] + " : " + sc["ko"]["texte"], sc["ok"]["titre"] + " : " + sc["ok"]["texte"]]
             if sc.get("type") == "editeur": parts.append(re.sub(r"\[([^|\]]+)\|([^\]]+)\]", r"\2", sc.get("ecran", "")))
             out.append((f"{i}-{n}", " ".join(re.sub(r"[.,;:]+$", "", clean(x)) + "." for x in parts if clean(x)).replace(",.", ",").replace("?.", "?").replace("!.", "!"), narr))
+    elif f == "fruits":
+        for n, sc in enumerate(p.get("scenes", [])):
+            out.append((f"{i}-s{n}", clean(sc.get("texte")), "seconde" if sc.get("qui") == "poire" else "principale"))
+        if p.get("fin"):
+            out.append((f"{i}-fin", clean(p["fin"]), "principale"))
     elif f == "capture":
         out.append((f"{i}-hook", clean(p.get("hook")), narr))
         for a, pl in enumerate(p.get("plans", [])):

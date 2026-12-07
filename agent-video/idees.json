@@ -2598,5 +2598,95 @@
   "post_text": "Ce message au groupe de révision a 5 fautes. Tu les vois ? 🔍\n\nÉcris ton score en commentaire : 1, 2, 3, 4 ou 5 👇\n\nPendant les examens, même un petit message te fait douter. LexyLab souligne les fautes pendant que tu écris, même quand tu écris les mots comme tu les entends.\n\nLexyLab, le correcteur pensé pour la dyslexie. Lien en bio 👆\n\n#dyslexie #dysorthographie #dys #etudiant #examens #quiz #lexylab",
   "tiktok_title": "5 fautes dans un message de révision",
   "tiktok_text": "Ce message au groupe de révision a 5 fautes 🔍 Ton score en commentaire 👇 #dyslexie #dys #etudiant #quiz #lexylab"
+ },
+ {
+  "id": "fruits-pomme-annee-sauvee",
+  "format": "fruits",
+  "pilier": "emotion",
+  "cible": "eleves et etudiants",
+  "hypothese": "La tendance « histoires de fruits » (personnages, dispute, rebondissement) + la phrase d'école « tu ne fais pas attention » retient mieux que nos formats texte (4,4 s en moyenne)",
+  "params": {
+   "music": "calme",
+   "ecran": "Le [soleille|soleil] [chofe|chauffe] la [tère|terre] et [lo|l'eau] [sévapore|s'évapore].",
+   "scenes": [
+    {
+     "qui": "poire",
+     "texte": "Quatre sur vingt, Pomme.",
+     "decor": "classe",
+     "tableau": "Interro n°1",
+     "action": "montre_copie",
+     "note": "4/20",
+     "pomme": "choquee",
+     "poire": "severe"
+    },
+    {
+     "qui": "poire",
+     "texte": "Encore raté ! Tu ne fais pas attention !",
+     "decor": "classe",
+     "tableau": "Interro n°2",
+     "action": "doigt",
+     "pomme": "triste",
+     "poire": "fachee"
+    },
+    {
+     "qui": "pomme",
+     "texte": "Mais je fais attention… Tout ça parce que je suis dyslexique !",
+     "decor": "classe",
+     "tableau": "Interro n°2",
+     "action": "tete_bras",
+     "pomme": "triste",
+     "poire": "severe"
+    },
+    {
+     "qui": "poire",
+     "texte": "Si ça continue, tu redoubles !",
+     "decor": "classe",
+     "tableau": "Interro n°2",
+     "action": "bras_croises",
+     "pomme": "choquee",
+     "poire": "fachee"
+    },
+    {
+     "qui": "pomme",
+     "texte": "Heureusement, j'ai trouvé LexyLab !",
+     "decor": "chambre",
+     "action": "ordi",
+     "pomme": "contente"
+    },
+    {
+     "qui": "pomme",
+     "texte": "Il souligne mes fautes en direct, et je corrige en un clic.",
+     "decor": "chambre",
+     "action": "ecran",
+     "pomme": "contente"
+    },
+    {
+     "qui": "poire",
+     "texte": "Seize sur vingt ? Bravo, Pomme !",
+     "decor": "classe",
+     "tableau": "Interro n°3",
+     "action": "montre_copie",
+     "note": "16/20",
+     "note_ok": true,
+     "pomme": "contente",
+     "poire": "surprise"
+    },
+    {
+     "qui": "pomme",
+     "texte": "Mon année est sauvée, grâce à LexyLab !",
+     "decor": "classe",
+     "tableau": "Fin d'année",
+     "tableau2": "Bonnes vacances !",
+     "action": "brandit",
+     "note": "16/20",
+     "pomme": "fiere",
+     "poire": "contente"
+    }
+   ],
+   "fin": "Le lien LexyLab est en bio !"
+  },
+  "post_text": "Quatre sur vingt… « Tu ne fais pas attention ! » 🍏\n\nPetite Pomme est dyslexique, et ses interros tournent mal. Jusqu'au jour où elle découvre LexyLab, le correcteur qui souligne les fautes en direct, même quand on écrit les mots comme on les entend.\n\nToi aussi, on t'a déjà dit que tu ne faisais pas attention ? 👇\n\nLexyLab, le correcteur pensé pour la dyslexie. Le lien est en bio 👆\n\n#dyslexie #dys #histoiredefruits #ecole #dysorthographie #lexylab",
+  "tiktok_title": "Petite Pomme est dyslexique 🍏",
+  "tiktok_text": "Petite Pomme est dyslexique… et sa maîtresse ne comprend pas 🍏 #dyslexie #dys #histoiredefruits #ecole #lexylab"
  }
 ]

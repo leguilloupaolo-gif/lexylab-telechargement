@@ -1,0 +1,248 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;padding:0;background:#FFF6EC}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Poppins','Noto Color Emoji',sans-serif;color:#1d1d1d;background:#FFF6EC}
+  svg#scene{position:absolute;left:0;top:0}
+  .hdr{position:absolute;left:50px;top:62px;display:flex;align-items:center;gap:14px;font-weight:700;font-size:38px;z-index:5}
+  .hdr img{width:58px;height:auto}
+  .hdr .lab{color:#1DB584}
+  #sub{position:absolute;left:50px;right:50px;top:1300px;display:flex;flex-direction:column;align-items:center;z-index:6}
+  #sub .who{font-weight:800;font-size:40px;padding:6px 26px;border-radius:30px;color:#fff;margin-bottom:-14px;z-index:2;border:5px solid #1d1d1d}
+  #sub .box{background:#fff;border:7px solid #1d1d1d;border-radius:36px;padding:34px 42px 30px;font-weight:800;font-size:66px;line-height:1.2;text-align:center;box-shadow:0 10px 0 rgba(0,0,0,.18)}
+  #sub .box .w{opacity:.35}
+  #sub .box .on{opacity:1}
+  #scr{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;transform-origin:540px 800px;z-index:4}
+  #scr .card{position:absolute;left:60px;top:430px;width:960px;height:700px;box-sizing:border-box;background:#fff;border:8px solid #1d1d1d;border-radius:28px}
+  #scr .bar{position:absolute;left:60px;top:430px;width:960px;height:78px;box-sizing:border-box;background:#EEF3FA;border:8px solid #1d1d1d;border-radius:28px 28px 0 0;display:flex;align-items:center;gap:14px;padding-left:28px}
+  #scr .bar i{width:22px;height:22px;border-radius:50%;display:inline-block;border:3px solid #1d1d1d}
+  #scr .base{position:absolute;left:20px;top:1126px;width:1040px;height:40px;background:#cfd6e0;border:8px solid #1d1d1d;border-radius:0 0 34px 34px}
+  #scr .stxt{position:absolute;left:120px;top:560px;width:840px;font-size:60px;line-height:1.55;font-weight:600}
+  .wavy{text-decoration:underline wavy #E23B3B;text-decoration-thickness:5px;text-underline-offset:14px}
+  .fix{color:#1DB584;font-weight:800}
+  .caret{display:inline-block;width:6px;height:62px;background:#1d1d1d;vertical-align:-10px;margin-left:3px}
+  #end{position:absolute;inset:0;opacity:0;z-index:8;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+       background:radial-gradient(circle at 50% 38%,#0f3b3a 0%,#0b1630 55%,#070d1f 100%);color:#fff}
+  #end img{width:260px;margin-bottom:60px}
+  #end .l1{font-weight:800;font-size:128px;line-height:1.05;letter-spacing:-2px}
+  #end .l1 span{background:linear-gradient(90deg,#3aa0ff,#2fd08a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  #end .l2{font-weight:800;font-size:150px;line-height:1.05;margin-top:24px}
+  #end .l3{font-weight:500;font-size:44px;color:#b9c6dd;margin-top:70px}
+</style></head>
+<body>
+<div id="stage">
+  <svg id="scene" width="1080" height="1920" viewBox="0 0 1080 1920"><g id="world" stroke-linecap="round" stroke-linejoin="round"></g></svg>
+  <div class="hdr"><img src="../lib/logo.png"><span>Lexy<span class="lab">Lab</span></span></div>
+  <div id="scr"><div class="card"></div><div class="bar"><i style="background:#FF6B6B"></i><i style="background:#FFD166"></i><i style="background:#06D6A0"></i></div><div class="base"></div><div class="stxt" id="stxt"></div></div>
+  <div id="sub"></div>
+  <div id="end"><img src="../lib/logo.png"><div class="l1">Le lien <span>LexyLab</span></div><div class="l2">est en bio 👆</div><div class="l3" id="endsub">Le correcteur pensé pour la dyslexie</div></div>
+</div>
+<script src="../lib/common.js"></script>
+<script>
+/* Format « fruits » : petite histoire avec des personnages fruits dessinés (Petite Pomme, élève dys ; madame Poire, la maîtresse).
+   params = {
+     scenes:[{qui:"poire"|"pomme"|"narrateur", texte:"…", decor:"classe"|"chambre", action:"…", note:"4/20", note_ok:false,
+              pomme:"triste|neutre|choquee|contente|fiere", poire:"severe|fachee|surprise|contente", tableau:"Interro n°1"}],
+     ecran:"Il [ecri|écrit] …",            texte tapé dans LexyLab (scènes action "ordi" puis "ecran")
+     fin:"Le lien LexyLab est en bio",       dit par la voix principale sur l'écran de fin
+     music:"calme|joyeux|tension" }
+   actions : montre_copie (Poire montre la copie), doigt, bras_croises, applaudit, tete_bras (Pomme), ordi, ecran, brandit (Pomme montre sa copie).
+   Voix (voir voix/preparer_voix.py) : <id>-s<n> (Pomme et narrateur = voix principale, Poire = voix seconde), <id>-fin.
+   Sous-titres : le texte de chaque scène, mot par mot, en gros. */
+let SC=null, TLS=[], END0=0, DUR=0, segs=[], wrongLen=0;
+const clamp=U.clamp, ease=U.ease;
+const P=(d,x='')=>`<path d="${d}" ${x}/>`, C=(cx,cy,r,x='')=>`<circle cx="${cx}" cy="${cy}" r="${r}" ${x}/>`,
+      E=(cx,cy,rx,ry,x='')=>`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" ${x}/>`, L=(a,b,c,d,x='')=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" ${x}/>`;
+const INK='#1d1d1d';
+const NAMES={pomme:['Pomme','#4FA62A'],poire:['Mme Poire','#D99A00'],narrateur:null};
+
+function words(s){ return (s||'').split(/\s+/).filter(Boolean).length; }
+function sceneDur(n,s){ const f=`voix/${SC._id}-s${n}.m4a`; const d=(SC._voix_dur||{})[f]; const base=d? d+0.75 : 0.42*words(s.texte)+1.0; return Math.max(s.min||2.4, base) + (s.action==='ecran'?1.2:0); }
+
+// ---------- décors ----------
+function decor(kind,t,sc){
+  let o='';
+  if(kind==='chambre'){
+    o+=`<rect x="0" y="0" width="1080" height="1200" fill="#27325A"/>`+`<rect x="0" y="1200" width="1080" height="720" fill="#3A3150"/>`;
+    o+=`<rect x="90" y="300" width="300" height="360" rx="14" fill="#1A2244" stroke="${INK}" stroke-width="8"/>`+L(240,300,240,660,`stroke="${INK}" stroke-width="7"`)+L(90,480,390,480,`stroke="${INK}" stroke-width="7"`);
+    o+=C(320,370,34,'fill="#F7E7A1"')+C(305,360,30,'fill="#1A2244"');
+    [[140,340],[200,420],[150,560],[330,560],[290,440]].forEach(([x,y],i)=>o+=C(x,y,4+(Math.sin(t*3+i)+1)*1.5,'fill="#fff"'));
+    o+=`<rect x="760" y="380" width="200" height="140" rx="10" fill="#F7C9D9" stroke="${INK}" stroke-width="6"/>`+P('M790,500 L840,440 L875,480 L905,450 L935,500','stroke="#fff" stroke-width="6" fill="none"');
+    o+=E(780,980,120,20,'fill="#FFE9A8" opacity=".25"');
+    return o;
+  }
+  o+=`<rect x="0" y="0" width="1080" height="1200" fill="#FCE8D2"/>`+`<rect x="0" y="1200" width="1080" height="720" fill="#E7C9A5"/>`;
+  o+=`<rect x="0" y="1190" width="1080" height="16" fill="#C9A27A"/>`;
+  o+=`<rect x="430" y="250" width="590" height="330" rx="14" fill="#2F5D4E" stroke="#8A5A33" stroke-width="16"/>`;
+  if(sc.tableau) o+=`<text x="725" y="390" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="64" fill="#F2F2EC">${U.esc(sc.tableau)}</text>`;
+  if(sc.tableau2) o+=`<text x="725" y="480" text-anchor="middle" font-family="Poppins" font-weight="500" font-size="42" fill="#CFE3D8">${U.esc(sc.tableau2)}</text>`;
+  o+=`<rect x="460" y="580" width="120" height="14" fill="#8A5A33"/>`;
+  o+=`<rect x="70" y="270" width="250" height="300" rx="10" fill="#CDE8FF" stroke="${INK}" stroke-width="8"/>`+L(195,270,195,570,`stroke="${INK}" stroke-width="7"`)+L(70,420,320,420,`stroke="${INK}" stroke-width="7"`);
+  o+=C(140,320,22,'fill="#FFD166"');
+  return o;
+}
+// ---------- feuille ----------
+function sheet(x,y,w,h,note,ok,rot=0){
+  const col=ok?'#1DB584':'#E23B3B';
+  let o=`<g transform="rotate(${rot} ${x+w/2} ${y+h/2})"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="#fff" stroke="${INK}" stroke-width="6"/>`;
+  for(let i=0;i<5;i++){ const yy=y+h*0.42+i*h*0.11; o+=L(x+w*0.12,yy,x+w*0.88,yy,'stroke="#C9D2DF" stroke-width="5"');
+    if(!ok && i!==2) o+=P(`M${x+w*(0.2+0.13*i)},${yy-4} q10,-12 20,0 t20,0`,`stroke="${col}" stroke-width="5" fill="none"`); }
+  if(note){ o+=E(x+w*0.5,y+h*0.2,w*0.36,h*0.13,`fill="none" stroke="${col}" stroke-width="6"`);
+    o+=`<text x="${x+w*0.5}" y="${y+h*0.2+h*0.06}" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="${h*0.17}" fill="${col}">${U.esc(note)}</text>`; }
+  return o+'</g>';
+}
+// ---------- visages ----------
+function eyes(cx,cy,s,mood,look=0){
+  let o=''; const dx=34*s, ry=(mood==='choquee'||mood==='surprise'?30:24)*s, rx=20*s;
+  [-1,1].forEach(g=>{ o+=E(cx+g*dx,cy,rx,ry,`fill="#fff" stroke="${INK}" stroke-width="4"`)+C(cx+g*dx+look*s,cy+3*s,11*s,`fill="${INK}"`)+C(cx+g*dx+look*s-4*s,cy-4*s,4*s,'fill="#fff"'); });
+  if(mood==='triste'||mood==='fachee'||mood==='severe'){ const k=mood==='triste'?1:-1;
+    o+=L(cx-dx-20*s,cy-34*s-k*8*s,cx-dx+18*s,cy-34*s+k*8*s,`stroke="${INK}" stroke-width="${6*s}"`)+L(cx+dx+20*s,cy-34*s-k*8*s,cx+dx-18*s,cy-34*s+k*8*s,`stroke="${INK}" stroke-width="${6*s}"`); }
+  else o+=P(`M${cx-dx-18*s},${cy-36*s} q${18*s},${-12*s} ${36*s},0 M${cx+dx-18*s},${cy-36*s} q${18*s},${-12*s} ${36*s},0`,`stroke="${INK}" stroke-width="${5*s}" fill="none"`);
+  return o;
+}
+function mouth(cx,cy,s,mood,talk,t){
+  if(talk){ const k=(Math.sin(t*22)+1)/2; return E(cx,cy,16*s,(5+k*15)*s,`fill="#7A2230" stroke="${INK}" stroke-width="4"`); }
+  switch(mood){
+    case 'contente': case 'fiere': return P(`M${cx-26*s},${cy-6*s} Q${cx},${cy+28*s} ${cx+26*s},${cy-6*s} Z`,`fill="#7A2230" stroke="${INK}" stroke-width="4"`);
+    case 'choquee': case 'surprise': return E(cx,cy+4*s,13*s,17*s,`fill="#7A2230" stroke="${INK}" stroke-width="4"`);
+    case 'triste': return P(`M${cx-22*s},${cy+10*s} Q${cx},${cy-12*s} ${cx+22*s},${cy+10*s}`,`stroke="${INK}" stroke-width="${6*s}" fill="none"`);
+    case 'fachee': case 'severe': return L(cx-20*s,cy+4*s,cx+20*s,cy-2*s,`stroke="${INK}" stroke-width="${6*s}"`);
+    default: return L(cx-16*s,cy,cx+16*s,cy,`stroke="${INK}" stroke-width="${6*s}"`);
+  }
+}
+const arm=(d,col)=>P(d,`stroke="${INK}" stroke-width="30" fill="none"`)+P(d,`stroke="${col}" stroke-width="18" fill="none"`);
+const hand=(x,y,col)=>C(x,y,17,`fill="${col}" stroke="${INK}" stroke-width="5"`);
+
+// ---------- Petite Pomme ----------
+function pomme(t,u,sc,talk,cx=640){
+  const act=sc.action, mood=sc.pomme||'neutre';
+  let cy=905, look=0, o='';
+  if(act==='tete_bras') cy=950;
+  const bob=Math.sin(t*2.2)*4; cy+=bob;
+  const r=120, G='#8BD14E', GD='#5E9B2E';
+  // bras derrière (brandit)
+  const body=`M${cx},${cy-r*0.72} C${cx+r*0.9},${cy-r*1.25} ${cx+r*1.35},${cy-r*0.1} ${cx+r*0.95},${cy+r*0.6} C${cx+r*0.6},${cy+r*1.1} ${cx+r*0.15},${cy+r*0.95} ${cx},${cy+r*0.85} C${cx-r*0.15},${cy+r*0.95} ${cx-r*0.6},${cy+r*1.1} ${cx-r*0.95},${cy+r*0.6} C${cx-r*1.35},${cy-r*0.1} ${cx-r*0.9},${cy-r*1.25} ${cx},${cy-r*0.72} Z`;
+  if(act==='brandit'){ const k=ease(u*3); const hy=cy-260*k-20;
+    o+=arm(`M${cx-100},${cy+10} Q${cx-150},${cy-80} ${cx-95},${hy+40}`,GD)+arm(`M${cx+100},${cy+10} Q${cx+150},${cy-80} ${cx+95},${hy+40}`,GD);
+    o+=sheet(cx-120,hy-200,240,300,sc.note,true,Math.sin(t*5)*3)+hand(cx-95,hy+40,G)+hand(cx+95,hy+40,G); }
+  o+=P(`M${cx+4},${cy-r*0.7} Q${cx+8},${cy-r*1.0} ${cx+20},${cy-r*1.12}`,`stroke="#6B4226" stroke-width="12" fill="none"`);
+  o+=P(`M${cx+18},${cy-r*1.05} q45,-40 85,-10 q-40,40 -85,10 Z`,`fill="#5DBB2E" stroke="${INK}" stroke-width="5"`);
+  o+=P(body,`fill="${G}" stroke="${INK}" stroke-width="7"`);
+  o+=E(cx-r*0.5,cy-r*0.35,r*0.16,r*0.28,'fill="#fff" opacity=".45" transform="rotate(25 '+(cx-r*0.5)+' '+(cy-r*0.35)+')"');
+  if(act==='ordi'||act==='ecran') look=12;
+  if(act==='tete_bras') look=-6;
+  o+=eyes(cx,cy-r*0.05,1,mood,look);
+  o+=C(cx-62,cy+38,14,'fill="#FF8FA3" opacity=".55"')+C(cx+62,cy+38,14,'fill="#FF8FA3" opacity=".55"');
+  o+=mouth(cx,cy+r*0.42,1,mood,talk,t);
+  if(act==='tete_bras'){ o+=arm(`M${cx-120},${cy+40} Q${cx-60},${cy+120} ${cx+30},${cy+95}`,GD)+arm(`M${cx+120},${cy+40} Q${cx+60},${cy+120} ${cx-30},${cy+95}`,GD); }
+  else if(act==='ordi'||act==='ecran'){ const ty=Math.sin(t*28)*5; o+=arm(`M${cx+105},${cy+30} Q${cx+150},${cy+80} ${cx+175},${cy+92+ty}`,GD)+hand(cx+175,cy+92+ty,G)+arm(`M${cx-105},${cy+30} Q${cx-40},${cy+100} ${cx+120},${cy+95-ty}`,GD)+hand(cx+120,cy+95-ty,G); }
+  else if(act!=='brandit'){ o+=arm(`M${cx-110},${cy+30} Q${cx-150},${cy+80} ${cx-140},${cy+92}`,GD)+hand(cx-140,cy+92,G)+arm(`M${cx+110},${cy+30} Q${cx+150},${cy+80} ${cx+140},${cy+92}`,GD)+hand(cx+140,cy+92,G); }
+  return o;
+}
+// ---------- Madame Poire ----------
+function poire(t,u,sc,talk,x=250){
+  const act=sc.action, mood=sc.poire||'severe'; const y0=520+Math.sin(t*1.8)*3; let o='';
+  const Y='#F2C94C', YD='#C9A12E';
+  o+=L(x-45,y0+430,x-55,1190,`stroke="${INK}" stroke-width="14"`)+L(x+45,y0+430,x+55,1190,`stroke="${INK}" stroke-width="14"`);
+  o+=E(x-70,1196,40,16,`fill="#7A4A2A" stroke="${INK}" stroke-width="5"`)+E(x+70,1196,40,16,`fill="#7A4A2A" stroke="${INK}" stroke-width="5"`);
+  const body=`M${x},${y0} C${x+70},${y0} ${x+88},${y0+110} ${x+82},${y0+165} C${x+180},${y0+235} ${x+170},${y0+440} ${x},${y0+448} C${x-170},${y0+440} ${x-180},${y0+235} ${x-82},${y0+165} C${x-88},${y0+110} ${x-70},${y0} ${x},${y0} Z`;
+  o+=P(`M${x},${y0+4} Q${x-6},${y0-30} ${x+12},${y0-52}`,`stroke="#6B4226" stroke-width="12" fill="none"`);
+  o+=P(body,`fill="${Y}" stroke="${INK}" stroke-width="7"`);
+  o+=P(`M${x-150},${y0+300} Q${x},${y0+340} ${x+150},${y0+300} L${x+160},${y0+380} Q${x},${y0+470} ${x-160},${y0+380} Z`,`fill="#3B7BF0" stroke="${INK}" stroke-width="6"`);
+  o+=E(x-40,y0+110,14,34,'fill="#fff" opacity=".45"');
+  const ey=y0+150, s=0.85;
+  o+=eyes(x,ey,s,mood,act==='montre_copie'||act==='doigt'?8:0);
+  o+=C(x-29,ey,26,`fill="none" stroke="#7A4A2A" stroke-width="5"`)+C(x+29,ey,26,`fill="none" stroke="#7A4A2A" stroke-width="5"`)+L(x-4,ey,x+4,ey,'stroke="#7A4A2A" stroke-width="5"');
+  o+=mouth(x,y0+215,s,mood,talk,t);
+  const sx=x+150, sy=y0+260;
+  if(act==='montre_copie'){ const k=ease(u*3.5); const hx=sx+60+120*k, hy=sy-60-140*k;
+    o+=arm(`M${x-140},${sy} Q${x-190},${sy+90} ${x-170},${sy+160}`,YD)+hand(x-170,sy+160,Y);
+    o+=sheet(hx-20,hy-250,250,320,sc.note,!!sc.note_ok,6-k*6)+arm(`M${sx-10},${sy} Q${sx+40},${sy-20} ${hx},${hy}`,YD)+hand(hx,hy,Y); }
+  else if(act==='doigt'){ const w=Math.sin(t*12)*22;
+    o+=arm(`M${x-140},${sy} Q${x-190},${sy+90} ${x-170},${sy+160}`,YD)+hand(x-170,sy+160,Y);
+    o+=arm(`M${sx-10},${sy} Q${sx+60},${sy-60} ${sx+70+w},${sy-170}`,YD)+hand(sx+70+w,sy-170,Y)+L(sx+70+w,sy-185,sx+72+w,sy-235,`stroke="${INK}" stroke-width="22"`)+L(sx+70+w,sy-185,sx+72+w,sy-235,`stroke="${Y}" stroke-width="11"`); }
+  else if(act==='bras_croises'){ o+=arm(`M${x-140},${sy} Q${x-40},${sy+90} ${x+80},${sy+60}`,YD)+arm(`M${x+140},${sy} Q${x+40},${sy+110} ${x-80},${sy+70}`,YD)+hand(x+80,sy+60,Y)+hand(x-80,sy+70,Y); }
+  else if(act==='applaudit'||act==='brandit'){ const k=(Math.sin(t*16)+1)/2*30; o+=arm(`M${x-140},${sy} Q${x-80},${sy+40} ${x-15-k},${sy-30}`,YD)+arm(`M${x+140},${sy} Q${x+80},${sy+40} ${x+15+k},${sy-30}`,YD)+hand(x-15-k,sy-30,Y)+hand(x+15+k,sy-30,Y); }
+  else { o+=arm(`M${x-140},${sy} Q${x-190},${sy+90} ${x-170},${sy+160}`,YD)+hand(x-170,sy+160,Y)+arm(`M${x+140},${sy} Q${x+190},${sy+90} ${x+170},${sy+160}`,YD)+hand(x+170,sy+160,Y); }
+  return o;
+}
+function desk(kind,laptop,glow){
+  let o=`<rect x="440" y="1000" width="560" height="34" rx="6" fill="#B07A4A" stroke="${INK}" stroke-width="7"/><rect x="470" y="1034" width="500" height="160" fill="#C98E58" stroke="${INK}" stroke-width="7"/>`;
+  if(laptop){ o+=P('M760,996 L900,996 L930,860 L800,860 Z',`fill="#cfd6e0" stroke="${INK}" stroke-width="7"`);
+    if(glow) o+=P('M770,990 L896,990 L922,866 L806,866 Z','fill="#BFE6FF" opacity=".8"');
+    o+=`<image href="../lib/logo.png" x="842" y="902" width="40" height="36"/>`; }
+  return o;
+}
+
+// ---------- écran LexyLab (scènes ordi / ecran) ----------
+function screenHTML(phase,k){
+  // phase 'type' : frappe 0..1 + soulignement ; phase 'fix' : corrections une par une (k = nb corrigées)
+  let html='', left = phase==='type'? Math.floor(wrongLen*k) : 1e9, ei=0;
+  for(const sg of segs){
+    if(left<=0) break;
+    if(sg.t!==undefined){ html+=U.esc(sg.t.slice(0,left)); left-=sg.t.length; }
+    else { const full=left>=sg.e.length, part=sg.e.slice(0,left); left-=sg.e.length;
+      if(phase==='fix' && ei<k) html+=`<span class="fix">${U.esc(sg.f)}</span>`;
+      else html+=`<span class="${full&&(phase==='fix'||k>0.98)?'wavy':''}">${U.esc(part)}</span>`;
+      ei++; }
+  }
+  if(phase==='type' && k<1) html+='<span class="caret"></span>';
+  return html;
+}
+
+// ---------- sous-titres ----------
+let lastSub='';
+function showSub(t){
+  const el=document.getElementById('sub');
+  const i=TLS.findIndex(w=>t>=w[0]&&t<w[1]);
+  if(i<0||t>=END0){ el.style.opacity=0; return; }
+  const s=SC.scenes[i], w=TLS[i];
+  const ws=s.texte.split(/\s+/); const vf=`voix/${SC._id}-s${i}.m4a`; const vd=(SC._voix_dur||{})[vf]||0.42*ws.length;
+  const k=clamp((t-w[0]-0.25)/vd,0,1); const on=Math.ceil(k*ws.length);
+  const nm=NAMES[s.qui];
+  el.innerHTML=(nm?`<div class="who" style="background:${nm[1]}">${nm[0]}</div>`:'')+`<div class="box">${ws.map((x,j)=>`<span class="w ${j<on?'on':''}">${U.esc(x)}</span>`).join(' ')}</div>`;
+  el.style.opacity=clamp((t-w[0])/0.15,0,1)*clamp((w[1]-t)/0.12,0,1);
+}
+
+function init(p){
+  SC=p; segs=U.parseErr(p.ecran||''); wrongLen=U.wrongLen(segs);
+  let t=0.15; TLS=p.scenes.map((s,n)=>{ const d=sceneDur(n,s); const w=[t,t+d]; t+=d; return w; });
+  END0=t; DUR=END0+3.4;
+  const ev=[]; const wanted=[];
+  p.scenes.forEach((s,n)=>{ ev.push({t:TLS[n][0],type:n&&p.scenes[n-1].decor!==s.decor?'whoosh':'pop'}); wanted.push([TLS[n][0]+0.25,'s'+n]);
+    if(s.action==='montre_copie') ev.push({t:TLS[n][0]+0.5,type:s.note_ok?'ding':'buzz'});
+    if(s.action==='ecran'){ const nf=segs.filter(x=>x.e).length; for(let k=0;k<nf;k++) ev.push({t:TLS[n][0]+0.6+k*0.55,type:'ding'}); }
+    if(s.action==='applaudit'||s.action==='brandit') ev.push({t:TLS[n][0]+0.3,type:'swoosh-up'}); });
+  wanted.push([END0+0.4,'fin']);
+  ev.push({t:END0,type:'chime'});
+  // les voix ne se chevauchent pas : U.autoVoices décale si besoin
+  const av=U.autoVoices(p,wanted); ev.push(...av);
+  const typing=[]; p.scenes.forEach((s,n)=>{ if(s.action==='ordi') typing.push([TLS[n][0]+(TLS[n][1]-TLS[n][0])*0.45,TLS[n][1]-0.2]); });
+  if(av.end>DUR-0.5) DUR=av.end+0.6;
+  return {duration:DUR, events:ev, typing, music:p.music||'calme'};
+}
+function render(t){
+  const stage=document.getElementById('stage'); stage.style.opacity=clamp(t/0.3,0,1);
+  let i=TLS.findIndex(w=>t>=w[0]&&t<w[1]); if(i<0) i= t<TLS[0][0]?0:TLS.length-1;
+  const s=SC.scenes[i], w=TLS[i], u=clamp((t-w[0])/(w[1]-w[0]),0,1);
+  const vf=`voix/${SC._id}-s${i}.m4a`; const vd=(SC._voix_dur||{})[vf]||0.42*words(s.texte);
+  const talking=t>w[0]+0.25 && t<w[0]+0.25+vd;
+  const kind=s.decor||'classe';
+  let o=decor(kind,t,s);
+  const showPoire = kind==='classe';
+  if(showPoire) o+=poire(t,u,s,talking&&s.qui==='poire');
+  o+=pomme(t,u,s,talking&&s.qui==='pomme');
+  o+=desk(kind, kind==='chambre'||s.action==='ordi'||s.action==='ecran', kind==='chambre');
+  document.getElementById('world').innerHTML=o;
+  // écran
+  const scr=document.getElementById('scr'); let k=0, html='';
+  if(s.action==='ordi'){ k=ease((u-0.4)/0.15); const tk=clamp((u-0.45)/0.5,0,1); html=screenHTML('type',tk); }
+  else if(s.action==='ecran'){ k=Math.min(1,ease((w[1]-t)/0.3)); const nf=segs.filter(x=>x.e).length; html=screenHTML('fix',Math.min(nf,Math.floor((t-w[0]-0.6)/0.55)+1)); }
+  scr.style.opacity=k; scr.style.transform=`scale(${0.5+0.5*k})`; if(k>0) document.getElementById('stxt').innerHTML=html;
+  document.getElementById('world').style.opacity=1-0.85*k;
+  showSub(t);
+  const e=document.getElementById('end'); e.style.opacity=ease((t-END0)/0.4);
+}
+window.init=init; window.render=render;
+</script>
+</body></html>
